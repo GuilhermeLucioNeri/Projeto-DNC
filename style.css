@@ -1,0 +1,108 @@
+*{
+    
+    font-family: "inter";
+    
+    
+}
+
+#titulo-topo{
+    margin-left: 200px;
+    margin-top: 200px;
+    font-size: 60px;
+}
+
+#texto-topo{
+    margin-left: 200px;
+    margin-top: 50px;
+    margin-bottom: 150px;
+    font-size: 30px;
+}
+
+#topo{
+    color: #FFFFFF;
+    background-image: url(imagens/img-fundo.svg);
+    padding: 10px;
+    
+}
+
+#menu-informacional{
+    background-color: #FFFFFF;
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+    font-size: 30px;
+    text-align:justify;
+}
+
+.textoinformacional{
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    margin: 50px;
+}
+
+#secao-imagem{
+    display: grid;
+    grid-auto-flow: column;
+    columns: auto;
+}
+
+#imagem{
+    width: 400px;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 70px;
+    
+}
+
+#texto{
+  text-align:center;
+    margin-top: 200px;
+    margin-right: 50px;
+    margin-left: 50px;
+
+}
+
+#titulo-formulario{
+    text-align: center;
+    margin-top: 50px;
+}
+
+#fomulario{
+    background-color: #303030;
+    color: #FFFFFF;
+    padding: 50px;
+    text-align: center
+}
+input{
+    Width:300px;
+    Height: 40px;
+    margin: 20px;
+    background-color: #FFFFFF;
+    border: 0px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+button{
+    background-color: #C07212;
+    width: 230px;
+    height: 40px;
+    margin: 20px;
+    border: 0px;
+    border-radius: 10px;
+    font-weight: bolder;
+    cursor: pointer;
+    color: #FFFFFF;
+    font-family: "Raleway"
+}
+
+button:hover{
+    background-color: #f59826;
+    color: white;
+    transform:translateY(-4px);
+    box-shadow: 0px 15px 20px #141414;
+    transition-duration: 0.13s ;
+    
+}
